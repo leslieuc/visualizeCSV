@@ -1,0 +1,12 @@
+name,age,salary,department,experience_years
+Alice,28,75000,Engineering,5
+Bob,35,90000,Engineering,10
+Charlie,42,110000,Engineering,15
+Diana,29,80000,Marketing,4
+Eve,32,95000,Marketing,8
+Frank,38,105000,Sales,12
+Grace,26,70000,Sales,3
+Henry,45,120000,Engineering,20
+Iris,31,88000,Marketing,7
+Jack,39,100000,Sales,11
+
